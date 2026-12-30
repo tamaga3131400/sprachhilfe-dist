@@ -5,13 +5,13 @@
     <language>de</language>
     <description>Updates for Sprachhilfe.</description>
     <item>
-      <title>Sprachhilfe 1.6.13</title>
-      <pubDate>Sun, 26 Jul 2026 21:47:13 +0000</pubDate>
-      <sparkle:version>1.6.13</sparkle:version>
-      <sparkle:shortVersionString>1.6.13</sparkle:shortVersionString>
+      <title>Sprachhilfe 1.6.22</title>
+      <pubDate>Wed, 30 Dec 2026 21:05:48 +0000</pubDate>
+      <sparkle:version>1.6.22</sparkle:version>
+      <sparkle:shortVersionString>1.6.22</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/tamaga3131400/sprachhilfe-source/tree/v1.6.13</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/tamaga3131400/sprachhilfe-dist/releases/download/v1.6.13/Sprachhilfe-1.6.13.dmg" sparkle:edSignature="EHhI1alr+n5WgdviLSwsi+UFRykmmiVmH8cKV0dPsloMduwseKNG4tuYonpQSQQTEdXraTn3ZqFtRWHRfLfEAw==" length="58249649" type="application/octet-stream" />
+      <sparkle:releaseNotesLink>https://github.com/tamaga3131400/sprachhilfe-source/tree/v1.6.22</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/tamaga3131400/sprachhilfe-dist/releases/download/v1.6.22/Sprachhilfe-1.6.22.dmg" sparkle:edSignature="NRRv6PrTz9iKYqEheyF/Ug5fvS8YAhI0SAefqgcOI/bta5qj3ejTFMLplVoVqx340Df38NxMtbWwUma7VOHzBQ==" length="83035576" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
